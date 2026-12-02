@@ -12,7 +12,15 @@ html,body{height:100%;margin:0}body{background:var(--bg);color:var(--fg);font-fa
 #ui b{font-size:15px}#ui button{font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:6px;padding:3px 10px;margin:4px 4px 0 0;cursor:pointer}
 #ui button:focus-visible{outline:3px solid var(--ec);outline-offset:2px}
 .dot{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
-</style></head><body>
+</style><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="大橋AP">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#1f4e78">
+</head><body>
 <canvas id="c"></canvas><div id="tags"></div>
 <div id="ui"><b>大橋國小無線基地台</b><br>UniFi UAP 39 台（數字為編號，高度與顏色為樓層）<br><span class="dot" style="background:#2e9e5b"></span>1F <span class="dot" style="background:#e08a00"></span>2F <span class="dot" style="background:#8250c8"></span>3F <span class="dot" style="background:#d8344a"></span>4F<br><span class="dot" style="background:var(--ec);border-radius:3px"></span>Edge Core 3 台<br>
 <button id="b1">斜視</button><button id="b2">俯視</button><button id="b3">隱藏標籤</button><br><span style="opacity:.75;font-size:12px">拖曳旋轉、滾輪縮放、雙指平移</span></div>
